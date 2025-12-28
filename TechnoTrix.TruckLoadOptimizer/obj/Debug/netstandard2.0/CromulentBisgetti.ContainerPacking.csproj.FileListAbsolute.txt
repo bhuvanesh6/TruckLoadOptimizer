@@ -1,0 +1,9 @@
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\bin\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.deps.json
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\bin\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.dll
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\bin\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.pdb
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.csprojAssemblyReference.cache
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.csproj.CoreCompileInputs.cache
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.AssemblyInfoInputs.cache
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.AssemblyInfo.cs
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.dll
+C:\VS_Projects\3DContainerPacking-master\src\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\CromulentBisgetti.ContainerPacking.pdb

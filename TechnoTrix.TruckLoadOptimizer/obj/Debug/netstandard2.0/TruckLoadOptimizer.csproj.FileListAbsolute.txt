@@ -1,0 +1,17 @@
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\bin\Debug\netstandard2.0\TruckLoadOptimizer.deps.json
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\bin\Debug\netstandard2.0\TruckLoadOptimizer.dll
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\bin\Debug\netstandard2.0\TruckLoadOptimizer.pdb
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\TruckLoadOptimizer.csproj.CoreCompileInputs.cache
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\TruckLoadOptimizer.AssemblyInfoInputs.cache
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\TruckLoadOptimizer.AssemblyInfo.cs
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\TruckLoadOptimizer.dll
+C:\VS_Projects\TruckLoadOptimizer\CromulentBisgetti.ContainerPacking\obj\Debug\netstandard2.0\TruckLoadOptimizer.pdb
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\bin\Debug\netstandard2.0\TruckLoadOptimizer.deps.json
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\bin\Debug\netstandard2.0\TruckLoadOptimizer.dll
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\bin\Debug\netstandard2.0\TruckLoadOptimizer.pdb
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\obj\Debug\netstandard2.0\TruckLoadOptimizer.AssemblyInfoInputs.cache
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\obj\Debug\netstandard2.0\TruckLoadOptimizer.AssemblyInfo.cs
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\obj\Debug\netstandard2.0\TruckLoadOptimizer.dll
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\obj\Debug\netstandard2.0\TruckLoadOptimizer.pdb
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\obj\Debug\netstandard2.0\TruckLoadOptimizer.csprojAssemblyReference.cache
+C:\VS_Projects\TruckLoadOptimizer\TechnoTrix.TruckLoadOptimizer\obj\Debug\netstandard2.0\TruckLoadOptimizer.csproj.CoreCompileInputs.cache

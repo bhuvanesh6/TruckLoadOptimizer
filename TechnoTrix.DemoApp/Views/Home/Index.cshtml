@@ -1,0 +1,635 @@
+﻿@{
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+
+<html lang="en-US" class="no-js logisco-mmenu-right">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <!-- Google Tag Manager -->
+    <!-- End Google Tag Manager -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Unanu: Truck Load Optimizer</title>
+    <link rel="canonical" href="#">
+    <link rel="stylesheet" type="text/css" href="css/vendor/bootstrap.min.css">
+    <style>
+        body {
+            margin: 0;
+        }
+
+        canvas {
+            width: 100%;
+            height: 100%;
+        }
+
+        table {
+            font-size: 14px;
+        }
+
+            table.borderless td, table.borderless th {
+                border: none !important;
+            }
+
+            /*table-condensed, table tr th, th .text-column {
+                background-color: #fb874f !important;
+                color: maroon !important;
+            }*/
+
+            table-condensed, table tr th, th .text-column {
+                background-color: gainsboro !important;
+                color: #fb874f !important;
+                border: 0px;
+                font-size: large !important;
+            }
+
+
+
+        .button-column {
+            width: 60px;
+        }
+
+        .text-column {
+            width: 160px;
+        }
+
+        .data-column {
+            width: 80px;
+        }
+
+        .algorithm-name-column {
+            width: 180px;
+        }
+
+        .gray-cell {
+            background-color: #ececec;
+        }
+
+        .data-column {
+            width: 160px !important;
+        }
+
+        .logisco-copyright-container
+        {
+            padding:10px !important;
+        }
+
+        .btn-primary {
+            background-color: gainsboro !important;
+            color: #fb874f !important;
+            border: 0px;
+        }
+    </style>
+
+    <script src="js/vendor/jquery.js"></script>
+    <script src="js/vendor/bootstrap.min.js"></script>
+    <script src="js/vendor/ko.js"></script>
+    <script src="js/vendor/ko-mapping.js"></script>
+    <script src="js/vendor/three-min.js"></script>
+    <script src="js/vendor/orbit-controls.js"></script>
+    <script src="js/container-packing.js"></script>
+
+
+
+    <link rel="stylesheet" href="style_files/style.css" type="text/css" media="all">
+    <link rel="stylesheet" href="style_files/page-builder.css" type="text/css" media="all">
+    <link rel="stylesheet" href="style_files/settings.css" type="text/css" media="all">
+    <link rel="stylesheet" href="style_files/base.css" type="text/css" media="all">
+    <link rel="stylesheet" href="style_files/style-core.css" type="text/css" media="all">
+    <link rel="stylesheet" href="style_files/logisco-style-custom.css" type="text/css" media="all">
+    <link rel="stylesheet" href="style_files/owl.carousel.min.css">
+    <link rel="stylesheet" href="style_files/owl.theme.default.min.css">
+    <link rel="stylesheet" href="style_files/animate.css">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="#images/fav-icon//apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="#images/fav-icon//favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="#images/fav-icon//favicon-16x16.png">
+    <link rel="manifest" href="#images/fav-icon//site.webmanifest">
+    <script src="chrome-extension://mooikfkahbdckldjjndioackbalphokd/assets/prompt.js"></script>
+</head>
+<body class="home page-template-default page page-id-2039 gdlr-core-body logisco-body logisco-body-front logisco-full  logisco-with-sticky-navigation  logisco-blockquote-style-2 gdlr-core-link-to-lightbox" data-home-url="index.php" data-new-gr-c-s-check-loaded="14.991.0" data-gr-ext-installed="">
+    <div class="logisco-mm-menu-wrap logisco-navigation-font mm-menu mm-pagedim-black mm-offcanvas mm-right" id="logisco-mobile-menu" data-slide="right">
+
+    </div>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W7JVXXV"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+
+
+    <div class="logisco-mobile-header-wrap">
+        <div class="logisco-mobile-header logisco-header-background logisco-style-slide logisco-sticky-mobile-navigation " id="logisco-mobile-header">
+            <div class="logisco-mobile-header-container logisco-container clearfix">
+                <div class="logisco-logo logisco-item-pdlr">
+                    <div class="logisco-logo-inner">
+                        <a class="" href="#index.php"><img src="style_files/logo-big.png" alt="" width="320" height="84" title="logo-big"></a>
+                    </div>
+                </div>
+                <div class="logisco-mobile-menu-right">
+
+                    <div class="logisco-mobile-menu">
+                        <a class="logisco-mm-menu-button logisco-mobile-menu-button logisco-mobile-button-hamburger" href="##logisco-mobile-menu"><span></span></a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="logisco-body-wrapper clearfix logisco-with-transparent-header logisco-with-frame zindex-po">
+        <div class="logisco-header-background-transparent navbar-fixed-top">
+            <div class="logisco-top-bar">
+                <div class="logisco-top-bar-background"></div>
+                <div class="logisco-top-bar-container logisco-top-bar-full top-bar-alin">
+                    <div class="logisco-top-bar-container-inner clearfix">
+                        <div class="logisco-top-bar-left logisco-item-pdlr">
+                            <div class="gdlr-core-dropdown-tab gdlr-core-js clearfix">
+                                <div class="gdlr-core-dropdown-tab-content-wrap">
+                                    <!-- <div class="gdlr-core-dropdown-tab-content gdlr-core-active" data-index=0>
+                                    <i class="fa fa-envelope-open" id="i_fdfd_1"></i><a href=mailto:admin@logiscotheme.co>info@unanu.com</a>
+                                        <div id="div_fdfd_1">|</div><i class="fa fa-phone" id="i_fdfd_2"></i>+91 - 9176696969</div> -->
+                                    <div class="logisco-logo logisco-item-pdlr">
+                                        <div class="logisco-logo-inner">
+                                            <a class="" href="#index.php"><img src="style_files/logo-big.png" alt="" width="320" height="84"></a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="logisco-top-bar-right-social">
+
+                            <header class="logisco-header-wrap logisco-header-style-plain  logisco-style-menu-right" data-navigation-offset="75">
+                                <div class="logisco-header-background"></div>
+                                <div class="logisco-header-container  logisco-header-full">
+                                    <div class="logisco-header-container-inner clearfix">
+
+
+                                    </div>
+                                </div>
+                            </header>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br /><br />
+    <div class="clearfix"></div>
+
+
+    <img style=" width:100%;   height:300px !important; margin-top:2px;" src="style_files/banner01.jpg">
+
+    <div class="clearfix"></div>
+
+
+    <div class="clearfix"></div>
+    <div style="background-color:gray">
+        <div id="content" class="container">
+            <div class="row">
+                <div class="col-xs-12">
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h5 class="panel-title pull-left">Rectangular / Square / Cylindrical packages dimensions</h5>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="panel-body">
+                            <table class="table table-condensed" style="font-size: 10px;">
+                                <thead>
+                                    <tr>
+                                        <th class="button-column"></th>
+                                        <th class="text-column">Name</th>
+                                        <th class="text-column text-center">Length</th>
+                                        <th class="text-column text-center">Width</th>
+                                        <th class="text-column text-center">Hieght</th>
+                                        <th class="text-column text-center">Quantity</th>
+                                        <th class="text-column text-center">Destination</th>
+                                        <th class="text-column text-center">Weightage</th>
+
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody data-bind="foreach: ItemsToPack">
+                                    <tr>
+                                        <td class="button-column"><button class="btn btn-danger btn-sm" data-bind="click: $root.RemoveItemToPack">&nbsp;<span class="glyphicon glyphicon-remove"></span>&nbsp;</button></td>
+                                        <td class="text-column"><input type="text" class="form-control input-sm" data-bind="value: Name" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Length" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Width" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Height" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Quantity" /></td>
+                                        @*<td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Group" /></td>*@
+
+
+                                        <td class="text-column text-center">
+                                            <select class="form-control input-sm text-center" data-bind="value: Group">
+                                                <option value="Ambur">Ambur</option>
+                                                <option value="Chennai">Chennai</option>
+                                                <option value="Coimbatore">Coimbatore</option>
+                                                <option value="Cuddalore">Cuddalore</option>
+                                                <option value="Dindigul">Dindigul</option>
+                                                <option value="Erode">Erode</option>
+                                                <option value="Gudiyatham">Gudiyatham</option>
+                                                <option value="Hosur">Hosur</option>
+                                                <option value="Kancheepuram">Kancheepuram</option>
+                                                <option value="Karaikkudi">Karaikkudi</option>
+                                                <option value="Karur">Karur</option>
+                                                <option value="Kumarapalayam">Kumarapalayam</option>
+                                                <option value="Kumbakonam">Kumbakonam</option>
+                                                <option value="Madurai">Madurai</option>
+                                                <option value="Nagapattinam">Nagapattinam</option>
+                                                <option value="Nagercoil">Nagercoil</option>
+                                                <option value="Neyveli">Neyveli</option>
+                                                <option value="Pollachi">Pollachi</option>
+                                                <option value="Pudukkottai">Pudukkottai</option>
+                                                <option value="Rajapalayam">Rajapalayam</option>
+                                                <option value="Ranipet">Ranipet</option>
+                                                <option value="Salem">Salem</option>
+                                                <option value="Sivakasi">Sivakasi</option>
+                                                <option value="Thanjavur">Thanjavur</option>
+                                                <option value="Thoothukkudi">Thoothukkudi</option>
+                                                <option value="Tiruchirappalli">Tiruchirappalli</option>
+                                                <option value="Tirunelveli">Tirunelveli</option>
+                                                <option value="Tiruppur">Tiruppur</option>
+                                                <option value="Tiruvannamalai">Tiruvannamalai</option>
+                                                <option value="Udhagamandalam">Udhagamandalam</option>
+                                                <option value="Vaniyambadi">Vaniyambadi</option>
+                                                <option value="Vellore">Vellore</option>
+                                                <option value="Vellore">Others</option>
+
+                                            </select>
+                                        </td>
+
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Weightage" /></td>
+
+                                        <td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="panel-footer">
+                            <table class="table table-condensed borderless" style="font-size: 14px;">
+                                <tr>
+                                    <td class="button-column"><button class="btn btn-success btn-sm" data-bind="click: AddNewItemToPack">&nbsp;<span class="glyphicon glyphicon-plus"></span>&nbsp;</button></td>
+                                    <td class="text-column"><input type="text" class="form-control input-sm" data-bind="value: NewItemToPack.Name" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewItemToPack.Length" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewItemToPack.Width" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewItemToPack.Height" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewItemToPack.Quantity" /></td>
+                                    @*<td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewItemToPack.Group" /></td>*@
+
+
+                                    <td class="text-column text-center">
+                                        <select class="form-control input-sm text-center" data-bind="value: NewItemToPack.Group">
+                                            <option value="Ambur">Ambur</option>
+                                            <option value="Chennai">Chennai</option>
+                                            <option value="Coimbatore">Coimbatore</option>
+                                            <option value="Cuddalore">Cuddalore</option>
+                                            <option value="Dindigul">Dindigul</option>
+                                            <option value="Erode">Erode</option>
+                                            <option value="Gudiyatham">Gudiyatham</option>
+                                            <option value="Hosur">Hosur</option>
+                                            <option value="Kancheepuram">Kancheepuram</option>
+                                            <option value="Karaikkudi">Karaikkudi</option>
+                                            <option value="Karur">Karur</option>
+                                            <option value="Kumarapalayam">Kumarapalayam</option>
+                                            <option value="Kumbakonam">Kumbakonam</option>
+                                            <option value="Madurai">Madurai</option>
+                                            <option value="Nagapattinam">Nagapattinam</option>
+                                            <option value="Nagercoil">Nagercoil</option>
+                                            <option value="Neyveli">Neyveli</option>
+                                            <option value="Pollachi">Pollachi</option>
+                                            <option value="Pudukkottai">Pudukkottai</option>
+                                            <option value="Rajapalayam">Rajapalayam</option>
+                                            <option value="Ranipet">Ranipet</option>
+                                            <option value="Salem">Salem</option>
+                                            <option value="Sivakasi">Sivakasi</option>
+                                            <option value="Thanjavur">Thanjavur</option>
+                                            <option value="Thoothukkudi">Thoothukkudi</option>
+                                            <option value="Tiruchirappalli">Tiruchirappalli</option>
+                                            <option value="Tirunelveli">Tirunelveli</option>
+                                            <option value="Tiruppur">Tiruppur</option>
+                                            <option value="Tiruvannamalai">Tiruvannamalai</option>
+                                            <option value="Udhagamandalam">Udhagamandalam</option>
+                                            <option value="Vaniyambadi">Vaniyambadi</option>
+                                            <option value="Vellore">Vellore</option>
+                                            <option value="Vellore">Others</option>
+
+                                        </select>
+                                    </td>
+
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewItemToPack.Weightage" /></td>
+
+
+                                    <td></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="row">
+                <div class="col-xs-12">
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h5 class="panel-title pull-left">Containers</h5>
+                            <div class="pull-right">
+
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="panel-body">
+                            <table class="table table-condensed" style="font-size: 14px;">
+                                <thead>
+                                    <tr>
+                                        <th class="button-column"></th>
+                                        <th class="text-column">Name</th>
+                                        <th class="text-column text-center">Length</th>
+                                        <th class="text-column text-center">Width</th>
+                                        <th class="text-column text-center">Height</th>
+                                        <th class="text-column text-center">Weightage</th>
+
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody data-bind="foreach: Containers">
+                                    <tr>
+                                        <td class="button-column"><button class="btn btn-danger btn-sm" data-bind="click: $root.RemoveContainer">&nbsp;<span class="glyphicon glyphicon-remove"></span>&nbsp;</button></td>
+                                        <td class="text-column"><input type="text" class="form-control input-sm" data-bind="value: Name" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Length" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Width" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: Height" /></td>
+                                        <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: ContainerWeightage" /></td>
+
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="panel-footer">
+                            <table class="table table-condensed borderless" style="font-size: 14px;">
+                                <tr>
+                                    <td class="button-column"><button class="btn btn-success btn-sm" data-bind="click: AddNewContainer">&nbsp;<span class="glyphicon glyphicon-plus"></span>&nbsp;</button></td>
+                                    <td class="text-column"><input type="text" class="form-control input-sm" data-bind="value: NewContainer.Name" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewContainer.Length" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewContainer.Width" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewContainer.Height" /></td>
+                                    <td class="data-column text-center"><input type="text" class="form-control input-sm text-center" data-bind="value: NewContainer.ContainerWeightage" /></td>
+                                    <td></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="row" id="Load-Analysis-div">
+                <div class="col-xs-12">
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h5 class="panel-title pull-left">Load Analysis</h5>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="panel-body">
+                            <table class="table table-condensed" style="font-size: 14px;">
+                                <thead>
+                                    <tr>
+
+                                        @*<th class="data-column text-center">Pack Time<br />(ms)</th>*@
+                                        <th class="data-column text-center"><div data-toggle="tooltip" title="% of container volume packed with items">Container Occupany<br /> % Used</div></th>
+                                        @*<th class="data-column text-center">No. of  Items<br />Packed</th>
+        <th class="data-column text-center">No. of  Items<br />Unpacked</th>*@
+                                        <th class="data-column text-center">Total <br />Packed</th>
+                                        <th class="data-column text-center">Total <br />Unpacked</th>
+                                        <th class="data-column text-center">Space Available<br />Container</th>
+                                        <th class="data-column text-center">Weight Limit<br />Container</th>
+                                        <th class="data-column text-center">Total<br />Weight</th>
+                                        <th class="data-column text-center">Total<br />Unpacked Weight</th>
+                                        <th class="data-column text-center">Consignment<br />View</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody data-bind="foreach: Containers">
+                                    <tr>
+                                        @*<td class="data-column text-center">
+                                        <table style="margin: auto;">
+                                            <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                <tr><td><p class="form-control-static" data-bind="text: PackTimeInMilliseconds"></p></td></tr>
+                                            </tbody>
+                                        </table>
+                                    </td>*@
+                                        <td class="data-column text-center">
+                                            <table style="margin: auto;">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr><td><p class="form-control-static" data-bind="text: PercentContainerVolumePacked"></p></td></tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+
+                                        @*<td class="data-column">
+                                        <table style="width: 100%">
+                                            <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                <tr class="text-center">
+                                                    <td data-bind="css: UnpackedItems.length == 0 && PackedItems.length != 0 ? 'bg-success' : ''">
+                                                        <p class="form-control-static" data-bind="text: PackedItems.length"></p>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </td>
+                                    <td class="data-column">
+                                        <table style="width: 100%">
+                                            <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                <tr class="text-center">
+                                                    <td data-bind="css: UnpackedItems.length == 0 && PackedItems.length != 0 ? 'bg-success' : ''">
+                                                        <p class="form-control-static" data-bind="text: UnpackedItems.length"></p>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </td>*@
+
+
+
+                                        <td class="data-column">
+                                            <table style="width: 100%">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr class="text-center">
+                                                        <td data-bind="css: UnpackedItems.length == 0 && PackedItems.length != 0 ? 'bg-success' : 'bg-danger'">
+                                                            <p class="form-control-static" data-bind="text: TotalPackedItems"></p>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                        <td class="data-column">
+                                            <table style="width: 100%">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr class="text-center">
+                                                        <td data-bind="css: UnpackedItems.length == 0 && PackedItems.length != 0 ? 'bg-success' : 'bg-danger'">
+                                                            <p class="form-control-static" data-bind="text: TotalUnpackedItems"></p>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+
+                                        <td class="data-column text-center">
+                                            <table style="margin: auto;">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr class="text-center">
+                                                        <td data-bind="css: IsCompletePack == true ? 'bg-danger' : 'bg-success' ">
+                                                            <p class="form-control-static" data-bind="text: IsCompletePack == true ? 'FULL' : 'Space Available'"></p>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+
+                                        <td class="data-column text-center">
+                                            <table style="margin: auto;">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr class="text-center">
+                                                        <td data-bind="css: IsWeightLimitReached == true ? 'bg-danger' : 'bg-success' ">
+                                                            <p class="form-control-static" data-bind="text: IsWeightLimitReached == true ? 'Over Weight' : 'NA' "></p>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+
+
+                                        <td class="data-column text-center">
+                                            <table style="margin: auto;">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr><td><p class="form-control-static" data-bind="text: TotalWeightage"></p></td></tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+
+                                        <td class="data-column text-center">
+                                            <table style="margin: auto;">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr><td><p class="form-control-static" data-bind="text: TotalWeightageUnpackedItems"></p></td></tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+
+
+                                        <td class="data-column text-right">
+                                            <table style="margin-left: auto;">
+                                                <tbody data-bind="foreach: AlgorithmPackingResults">
+                                                    <tr><td><button class="btn btn-link" data-toggle="modal" data-target=".render-modal" data-bind="click: $root.ShowPackingView.bind($parent)">&nbsp;<span class="glyphicon glyphicon-camera"></span>&nbsp;</button></td></tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="panel-footer">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="row">
+                <div class="col-xs-12">
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h3 class="panel-title pull-left"></h3>
+                            <div class="center-block">
+                                <button class="btn btn-primary btn-sm" data-bind="click: PackContainers">Estimate</button>
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="modal fade render-modal" tabindex="-1" role="dialog">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content" style="margin-bottom: 30px;">
+                        <div id="drawing-container" style="margin-top: 30px; text-align: center;"></div>
+                        <div class="text-center">
+                            <button class="btn btn-default" data-bind="click: UnpackItemInRender, enable: AreItemsPacked()"><span class="glyphicon glyphicon-chevron-left"></span></button>
+                            <button class="btn btn-default" data-bind="click: PackItemInRender, disable: AreAllItemsPacked()"><span class="glyphicon glyphicon-chevron-right"></span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="clearfix"></div>
+            <footer>
+
+                <div class="logisco-copyright-wrapper">
+                    <div class="logisco-copyright-container logisco-container clearfix">
+                        <div class="logisco-copyright-left logisco-item-pdlr">&copy All Rights Reserved</div>
+
+                    </div>
+                </div>
+
+
+            </footer>
+            <div class="clearfix"></div>
+            <div class="clearfix"></div>
+
+
+            <script>
+                document.oncontextmenu = document.body.oncontextmenu = function () { return false; }
+            </script>
+            <script>
+                var gdlr_core_pbf = {
+                    "admin": "",
+                    "video": {
+                        "width": "640",
+                        "height": "360"
+                    },
+                    "ajax_url": ""
+                };
+            </script>
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+        </body>
+</html>
+

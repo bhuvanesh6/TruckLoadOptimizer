@@ -1,0 +1,72 @@
+// JavaScript Document
+
+// Doc ready
+$(document).ready(function()
+{
+	"use strict";
+
+	// INIT VARS
+	var banner = "";
+	var today = new Date();
+	var year = today.getFullYear();
+
+	/* ------------------------------ */
+	/* SET LIVE DATES FOR EACH BANNER */
+	/* ------------------------------ */
+
+	// SPRING
+	var spring_pre = new Date('February 1, ' + year);
+	var spring = new Date('March 1, ' + year);
+
+	// NW BERRIES
+	var berries_pre = new Date('May 1, ' + year);
+	var berries = new Date('June 1, ' + year);
+
+	// FALL
+	var fall_pre = new Date('August 1, ' + year);
+	var fall = new Date('September 1, ' + year);
+
+	// XMAS
+	var xmas_pre = new Date('November 25, ' + year);
+	var xmas = new Date('December 25, ' + year);
+
+	/* ---------------------------- */
+	/* FIND OUT WHICH BANNER TO USE */
+	/* ---------------------------- */
+
+	// BEGINNING OF YEAR
+	if(today < spring_pre) { banner = "banner_xmas_a.jpg"; }
+
+	// SPRING IS COMING
+	else if(today >= spring_pre && today < spring) { banner = "banner_spring_b.jpg"; }
+
+	// SPRING IS HERE
+	else if(today >= spring && today < berries_pre) { banner = "banner_spring_a.jpg"; }
+
+	// NW BERRIES ARE COMING
+	else if(today >= berries_pre && today < berries) { banner = "banner_nwberries_b.jpg"; }
+
+	// NW BERRIES ARE HERE
+	else if(today >= berries && today < fall_pre) { banner = "banner_nwberries_a.jpg"; }
+
+	// FALL IS COMING
+	else if(today >= fall_pre && today < fall) { banner = "banner_fall_b.jpg"; }
+
+	// FALL IS HERE
+	else if(today >= fall && today < xmas_pre) { banner = "banner_fall_a.jpg"; }
+
+	// XMAS IS COMING
+	else if(today >= xmas_pre && today < xmas) { banner = "banner_xmas_b.jpg"; }
+
+	// XMAS IS HERE
+	else if(today >= xmas) { banner = "banner_xmas_a.jpg"; }
+
+	/* ---------------------------------------- */
+	/* MAKE SURE IT HAS A VALUE AND UPDATE HTML */
+	/* ---------------------------------------- */
+	if(banner !== "")
+	{
+		$("#banner_img").attr("src", "/graphics/banners/" + banner);
+		$("#banner_wrapper").show();
+	}
+});
